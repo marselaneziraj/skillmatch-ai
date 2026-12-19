@@ -1,0 +1,13 @@
+text,expected,reviewer
+"I clean customer records with SQL and Python, create Power BI dashboards and explain monthly sales trends to managers.",data analyst,
+"I use machine learning, statistical modelling and data mining to predict demand. I build recommender systems and publish research.",data scientist,
+"I maintain database performance, restore database backups and administer PostgreSQL clusters with replication and role permissions.",database administrator,
+"I build data pipelines in Spark and design cloud data warehouses. I manage ETL jobs and data storage for analytics.",data engineer,
+"I develop responsive websites using HTML, CSS, React and JavaScript. I debug browser compatibility issues.",web developer,
+"I screen applicants, interview candidates and help employers fill vacancies. I maintain a pipeline of candidates.",recruitment consultant,
+"I design logos, illustrations and brand identities. I prepare layouts for digital campaigns and printed brochures.",graphic designer,
+"I prepare financial statements, reconcile ledger accounts and review balance sheets for clients.",accountant,
+"I prepare laminated dough, bake croissants, decorate cakes and make chocolate desserts for a hotel kitchen.",pastry chef,
+"I evaluate a borrower's income, debt and payment history to assess creditworthiness before loan approval.",credit analyst,
+"I monitor patient vital signs, administer prescribed medication and provide bedside nursing care.",nurse responsible for general care,
+"I build artificial neural networks in Python and deploy deep learning applications for computer vision.",artificial intelligence engineer,

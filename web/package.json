@@ -1,0 +1,18 @@
+{
+  "name": "skillmatch-web",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "esbuild main.jsx --bundle --minify --outfile=dist/site.js && node copy.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "0.27.3",
+    "lucide-react": "0.563.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

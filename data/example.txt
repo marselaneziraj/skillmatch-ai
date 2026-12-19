@@ -1,0 +1,3 @@
+Junior data analyst | Retail analytics
+I cleaned datasets with Python and pandas, ran data quality checks in PostgreSQL and wrote SQL queries for monthly sales reports. I built dashboards in Power BI and Excel to explain changes in customer retention.
+My projects cover statistics, business intelligence, statistical analysis, data mining, data modeling and business analytics. I worked with the finance team to define data quality criteria and document data ethics decisions.
